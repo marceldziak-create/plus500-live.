@@ -1,0 +1,11 @@
+<resources>
+<string name="intro">Transmite la pantalla del teléfono a tu web. Introduce la contraseña del anfitrión, permite compartir y abre Plus500.</string>
+<string name="password_label">Contraseña del anfitrión</string><string name="password_hint">Introduce la contraseña de tu web</string><string name="password_required">Introduce la contraseña del anfitrión.</string>
+<string name="ready">Listo para emitir.</string><string name="authenticating">Comprobando la contraseña…</string><string name="connecting">Conectando la emisión…</string><string name="live">Estás en directo. Abre Plus500.</string><string name="reconnecting">Restableciendo la conexión…</string><string name="disconnected">La conexión ha finalizado. Inicia de nuevo la emisión.</string><string name="stopped">Emisión detenida.</string>
+<string name="viewers">Espectadores conectados: %1$d</string>
+<string name="start">Iniciar emisión de pantalla</string><string name="stop">Finalizar emisión</string><string name="open_plus500">Abrir Plus500</string><string name="open_web">Abrir mi web LIVE</string><string name="share_link">Compartir enlace con espectadores</string>
+<string name="select_screen">Elige Plus500 o la pantalla en el diálogo del sistema y confirma.</string><string name="permission_cancelled">No se permitió compartir la pantalla. Puedes volver a intentarlo.</string><string name="wrong_password">La contraseña del anfitrión no es correcta.</string><string name="connection_failed">No se pudo conectar. Comprueba internet e inténtalo de nuevo.</string>
+<string name="instructions">1. Introduce la contraseña e inicia la emisión.\n2. Confirma compartir pantalla en Android.\n3. Abre Plus500.\n4. Los espectadores ven la emisión en tu web habitual.\n5. Detén la emisión aquí o desde la notificación de Android.</string>
+<string name="privacy">La app elegida o toda la pantalla será visible públicamente en tu web LIVE. Oculta los datos que no quieras compartir antes de empezar. Algunas apps pueden bloquear la captura de pantalla.</string>
+<string name="no_audio">Esta versión transmite imagen sin acceso al micrófono ni a la cámara. La contraseña no se guarda en el teléfono. No es una app oficial de Plus500.</string>
+</resources>

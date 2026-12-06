@@ -1,0 +1,11 @@
+<resources>
+<string name="intro">Vysielaj obrazovku telefónu na svoj web. Zadaj heslo hostiteľa, povoľ zdieľanie a potom otvor Plus500.</string>
+<string name="password_label">Heslo hostiteľa</string><string name="password_hint">Zadaj heslo z webu</string><string name="password_required">Zadaj heslo hostiteľa.</string>
+<string name="ready">Pripravené na vysielanie.</string><string name="authenticating">Overujem heslo…</string><string name="connecting">Pripájam vysielanie…</string><string name="live">Vysielaš naživo. Teraz otvor Plus500.</string><string name="reconnecting">Obnovujem pripojenie…</string><string name="disconnected">Pripojenie bolo ukončené. Spusti vysielanie znova.</string><string name="stopped">Vysielanie je zastavené.</string>
+<string name="viewers">Pripojení diváci: %1$d</string>
+<string name="start">Spustiť vysielanie obrazovky</string><string name="stop">Ukončiť vysielanie</string><string name="open_plus500">Otvoriť Plus500</string><string name="open_web">Otvoriť môj LIVE web</string><string name="share_link">Zdieľať odkaz divákom</string>
+<string name="select_screen">V systémovom okne vyber Plus500 alebo obrazovku a potvrď spustenie.</string><string name="permission_cancelled">Zdieľanie nebolo povolené. Môžeš ho spustiť znova.</string><string name="wrong_password">Heslo hostiteľa nie je správne.</string><string name="connection_failed">Pripojenie sa nepodarilo. Skontroluj internet a skús to znova.</string>
+<string name="instructions">1. Zadaj heslo a spusti vysielanie.\n2. V systéme Android potvrď zdieľanie.\n3. Otvor Plus500.\n4. Diváci sledujú rovnaký web ako doteraz.\n5. Prenos zastavíš tu alebo v oznámení Androidu.</string>
+<string name="privacy">Zvolená aplikácia alebo celá obrazovka bude verejne viditeľná cez tvoj LIVE web. Pred spustením skry údaje, ktoré nechceš zdieľať. Niektoré aplikácie môžu zachytávanie obrazovky blokovať.</string>
+<string name="no_audio">Táto verzia vysiela obraz bez mikrofónu a kamery. Heslo sa neukladá do telefónu. Nejde o oficiálnu aplikáciu Plus500.</string>
+</resources>

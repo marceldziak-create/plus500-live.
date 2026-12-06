@@ -1,0 +1,11 @@
+<resources>
+<string name="intro">Broadcast your phone screen to your website. Enter your host password, allow sharing, then open Plus500.</string>
+<string name="password_label">Host password</string><string name="password_hint">Enter your website host password</string><string name="password_required">Enter the host password.</string>
+<string name="ready">Ready to broadcast.</string><string name="authenticating">Checking the password…</string><string name="connecting">Connecting the broadcast…</string><string name="live">You are live. Open Plus500 now.</string><string name="reconnecting">Reconnecting…</string><string name="disconnected">The connection ended. Start broadcasting again.</string><string name="stopped">Broadcast stopped.</string>
+<string name="viewers">Connected viewers: %1$d</string>
+<string name="start">Start screen broadcast</string><string name="stop">Stop broadcasting</string><string name="open_plus500">Open Plus500</string><string name="open_web">Open my LIVE website</string><string name="share_link">Share the viewer link</string>
+<string name="select_screen">Choose Plus500 or your screen in the system dialog and confirm.</string><string name="permission_cancelled">Sharing was not allowed. You can try again.</string><string name="wrong_password">The host password is incorrect.</string><string name="connection_failed">Could not connect. Check your internet connection and try again.</string>
+<string name="instructions">1. Enter your password and start broadcasting.\n2. Confirm screen sharing in Android.\n3. Open Plus500.\n4. Viewers watch on your existing website.\n5. Stop here or in the Android notification.</string>
+<string name="privacy">The selected app or your entire screen will be publicly visible through your LIVE website. Hide anything you do not want to share before starting. Some apps may block screen capture.</string>
+<string name="no_audio">This version broadcasts video without microphone or camera access. The password is not saved on your phone. This is not an official Plus500 app.</string>
+</resources>

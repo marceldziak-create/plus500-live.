@@ -1,0 +1,29 @@
+name: Build Android broadcaster
+on:
+  push:
+    branches: [android-live-broadcaster]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+      - name: Build and verify
+        run: gradle --no-daemon :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
+      - name: Package APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk Marcel-Trading-LIVE-Android.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Marcel-Trading-LIVE-Android
+          path: Marcel-Trading-LIVE-Android.apk
+          retention-days: 7

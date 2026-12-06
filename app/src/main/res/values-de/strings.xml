@@ -1,0 +1,11 @@
+<resources>
+<string name="intro">Übertrage deinen Handybildschirm auf deine Website. Gib das Gastgeber-Passwort ein, erlaube die Freigabe und öffne dann Plus500.</string>
+<string name="password_label">Gastgeber-Passwort</string><string name="password_hint">Passwort deiner Website eingeben</string><string name="password_required">Gib das Gastgeber-Passwort ein.</string>
+<string name="ready">Bereit zur Übertragung.</string><string name="authenticating">Passwort wird geprüft…</string><string name="connecting">Übertragung wird verbunden…</string><string name="live">Du bist live. Öffne jetzt Plus500.</string><string name="reconnecting">Verbindung wird wiederhergestellt…</string><string name="disconnected">Die Verbindung wurde beendet. Starte die Übertragung erneut.</string><string name="stopped">Übertragung beendet.</string>
+<string name="viewers">Verbundene Zuschauer: %1$d</string>
+<string name="start">Bildschirmübertragung starten</string><string name="stop">Übertragung beenden</string><string name="open_plus500">Plus500 öffnen</string><string name="open_web">Meine LIVE-Website öffnen</string><string name="share_link">Zuschauerlink teilen</string>
+<string name="select_screen">Wähle im Systemdialog Plus500 oder deinen Bildschirm und bestätige.</string><string name="permission_cancelled">Die Freigabe wurde nicht erlaubt. Du kannst es erneut versuchen.</string><string name="wrong_password">Das Gastgeber-Passwort ist falsch.</string><string name="connection_failed">Verbindung fehlgeschlagen. Prüfe deine Internetverbindung und versuche es erneut.</string>
+<string name="instructions">1. Passwort eingeben und Übertragung starten.\n2. Bildschirmfreigabe in Android bestätigen.\n3. Plus500 öffnen.\n4. Zuschauer sehen die Übertragung auf deiner bisherigen Website.\n5. Hier oder in der Android-Benachrichtigung beenden.</string>
+<string name="privacy">Die gewählte App oder der gesamte Bildschirm wird über deine LIVE-Website öffentlich sichtbar. Verberge vor dem Start alles, was du nicht teilen möchtest. Manche Apps blockieren Bildschirmaufnahmen.</string>
+<string name="no_audio">Diese Version überträgt das Bild ohne Mikrofon- oder Kamerazugriff. Das Passwort wird nicht auf dem Handy gespeichert. Keine offizielle Plus500-App.</string>
+</resources>
